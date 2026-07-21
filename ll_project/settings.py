@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     
     # 第三方应用程序
     'django_bootstrap5',
+    'django_simple_deploy',
     
     # Django默认添加的应用程序
     'django.contrib.admin',

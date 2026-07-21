@@ -1,5 +1,14 @@
 asgiref==3.11.1
+certifi==2026.6.17
+charset-normalizer==3.4.9
 Django==4.2.30
 django-bootstrap5==25.2
+django-simple-deploy==1.4.1
+dsd-scalingo==0.2.3
+idna==3.18
+pluggy==1.6.0
+requests==2.32.5
 sqlparse==0.5.5
+toml==0.10.2
 typing_extensions==4.16.0
+urllib3==2.6.3
