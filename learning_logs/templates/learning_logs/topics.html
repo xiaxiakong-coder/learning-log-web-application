@@ -11,7 +11,12 @@
       <li class="list-group-item border-0">
         <a href="{% url 'learning_logs:topic' topic.id %}">
           {{ topic.text }} </a>
-          &nbsp;&nbsp|&nbsp;&nbsp{{ topic.description|truncatechars:50 }}
+          &nbsp;&nbsp|&nbsp;&nbsp
+          {% if topic.description %}
+            {{ topic.description|truncatechars:50 }}
+          {% else %}
+            There is no descriotion yet.
+          {% endif %}
       </li>
     {% empty %}
       <li class="list-group-item border-0">No topics have been added yet.</li>
