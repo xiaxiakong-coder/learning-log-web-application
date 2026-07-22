@@ -10,7 +10,8 @@
     {% for topic in topics %}
       <li class="list-group-item border-0">
         <a href="{% url 'learning_logs:topic' topic.id %}">
-          {{ topic.text }}</a>
+          {{ topic.text }} </a>
+          &nbsp;&nbsp|&nbsp;&nbsp{{ topic.description|truncatechars:50 }}
       </li>
     {% empty %}
       <li class="list-group-item border-0">No topics have been added yet.</li>
